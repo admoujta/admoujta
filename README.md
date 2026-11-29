@@ -4,7 +4,7 @@
 ### Software Engineering · Full-Stack Web Development · Data & AI
 
 <p><strong>Computer Engineering & Networks student at EMSI</strong> · 1337 / 42 learner</p>
-<p>I design and build practical web applications, from responsive interfaces to backend services, APIs and databases.</p>
+<p>I build full-stack applications and explore AI engineering through language models, retrieval systems, APIs and databases.</p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://adam-moujtahid-portfolio.vercel.app/en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-moujtahid-0416b019a/)
@@ -20,9 +20,46 @@
 ## About me
 
 - **Primary focus:** Full-stack web development, software architecture, REST APIs and database design.
-- **Currently exploring:** Data engineering, AI and intelligent software systems.
+- **AI engineering:** GPT-style language models, tokenization, model training, evaluation and retrieval-augmented generation (RAG).
 - **Academic foundation:** Engineering at EMSI and hands-on C/Unix practice through 1337 / 42.
 - **How I work:** Build useful products, document decisions, test improvements and keep learning.
+
+## Featured Projects — AI & Machine Learning
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 [MiniGPT Studio](https://github.com/admoujta/MiniGPT)
+
+**Python · PyTorch · FastAPI · React**
+
+A GPT-style language model trained from random initialization, with custom byte-level BPE, causal attention and an interactive generation playground.
+
+- 443,232 parameters in the reference model
+- Validation perplexity: 30.47 (reference), 28.02 (wider model)
+- Training, sampling and reproducible experiments
+
+[Explore project](https://github.com/admoujta/MiniGPT)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔎 [CodeMind RAG](https://github.com/admoujta/codemind-engine)
+
+**Python · NumPy · SQLite · Ollama · React**
+
+A local-first codebase assistant that combines lexical and semantic retrieval with source-grounded answers.
+
+- AST and Tree-sitter chunking
+- BM25, cosine similarity and hybrid ranking
+- Clickable source citations and repository exploration
+
+[Explore project](https://github.com/admoujta/codemind-engine)
+
+</td>
+</tr>
+</table>
 
 ## Featured Projects — Web Applications
 
@@ -138,6 +175,12 @@ Personal portfolio for presenting web applications, engineering experience and p
 
 ![Backend](https://skillicons.dev/icons?i=django,fastapi,symfony,nodejs,postgres,mysql,mongodb)
 
+**AI & Machine Learning**
+
+![AI](https://skillicons.dev/icons?i=python,pytorch)
+
+`Transformers` · `BPE` · `BM25` · `RAG` · `Ollama` · `NumPy`
+
 **Engineering Tools**
 
 ![Tools](https://skillicons.dev/icons?i=git,github,docker,linux,bash,vscode)
@@ -154,7 +197,7 @@ I work across frontend, backend and systems programming. These are the languages
 |:--|:--|:--|
 | **TypeScript** | Modern React/Next.js interfaces | [Portfolio](https://github.com/admoujta/adam-moujtahid-portfolio) |
 | **JavaScript** | Interactive storefronts and web UI | [E-Commerce](https://github.com/admoujta/E-commerce) |
-| **Python** | Django and FastAPI backends | [Event Management](https://github.com/admoujta/Management-Event) |
+| **Python** | AI engineering and backend APIs | [MiniGPT](https://github.com/admoujta/MiniGPT) · [CodeMind](https://github.com/admoujta/codemind-engine) |
 | **PHP** | Symfony backend applications | [Restaurant Management](https://github.com/admoujta/restaurant-management-system) |
 | **HTML / CSS** | Responsive web interfaces | [E-Commerce](https://github.com/admoujta/E-commerce) |
 | **C** | Systems programming | [Libft](https://github.com/admoujta/Libft) |
@@ -167,7 +210,7 @@ I work across frontend, backend and systems programming. These are the languages
 
 ## Other Engineering Work
 
-These repositories are valuable parts of my training, but are **not web applications**, so they are intentionally kept outside Featured Projects.
+These repositories are valuable parts of my training, but are **not web applications**, so they are intentionally kept separate from the featured AI and web projects.
 
 | Area | Repositories | What I practised |
 |---|---|---|
