@@ -4,12 +4,13 @@
 
 ### Cybersecurity · Ethical Hacking · Network Security
 
-**Computer Engineering & Networks Student | EMSI · 1337 / 42**
+**4th-Year Engineering Student — Cybersecurity (Information Security) | EMSI · 1337 / 42**
 
 Building a strong foundation in offensive security, defensive security and secure systems engineering.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-moujtahid-0416b019a/)
 [![GitHub](https://img.shields.io/badge/GitHub-admoujta-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/admoujta)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-15803D?style=for-the-badge&logo=vercel&logoColor=white)](https://adam-moujtahid-portfolio.vercel.app/en)
 
 ![Focus](https://img.shields.io/badge/FOCUS-CYBERSECURITY-15803D?style=flat-square)
 ![Status](https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-334155?style=flat-square)
@@ -20,7 +21,7 @@ Building a strong foundation in offensive security, defensive security and secur
 
 ## About Me
 
-I am a computer engineering and networks student developing practical cybersecurity skills through systems programming, Linux administration, networking and hands-on security labs.
+I am a fourth-year engineering student specializing in Cybersecurity (Information Security) at EMSI, developing practical security skills through systems programming, Linux administration, networking and hands-on security labs.
 
 My objective is to understand how systems can be compromised, how vulnerabilities can be identified responsibly, and how organizations can protect their infrastructure and applications.
 
@@ -67,7 +68,7 @@ Network discovery · Traffic analysis · Web security testing
 | **Blue Team & SOC** | Log analysis, threat detection, SIEM and incident response fundamentals |
 | **Security Automation** | Python and Bash scripting, repeatable security checks |
 
-## Security Portfolio
+## Featured Projects — Systems & Application Security Foundations
 
 Existing engineering projects provide practical foundations for my cybersecurity journey. The security topics below are review and learning areas, not claims of completed security audits.
 
@@ -77,6 +78,39 @@ Existing engineering projects provide practical foundations for my cybersecurity
 | [Get Next Line](https://github.com/admoujta/Get-Next-Line) | File handling, buffers and memory safety |
 | [Medical Management System](https://github.com/admoujta/Medical-Management-System) | JWT authentication, tenant isolation and access control review |
 | [Restaurant Management System](https://github.com/admoujta/restaurant-management-system) | Role-based access control and web application security review |
+
+### Software Engineering & Web Applications
+
+| Project | Description |
+|:--|:--|
+| [Medical Management System](https://github.com/admoujta/Medical-Management-System) | Multi-tenant healthcare SaaS, JWT authentication and role-based access |
+| [Restaurant Management System](https://github.com/admoujta/restaurant-management-system) | Symfony application with role-based dashboards and reservations |
+| [Attendance & Grades Portal](https://github.com/admoujta/Portail-Absence) | Django and React academic management platform |
+| [Event Management](https://github.com/admoujta/Management-Event) | Event management application and REST API |
+| [E-Commerce Gaming Store](https://github.com/admoujta/E-commerce) | Responsive shopping interface and persistent cart |
+| [To-Do Application](https://github.com/admoujta/To_Do_list) | Django and React task management application |
+| [Personal Portfolio](https://github.com/admoujta/adam-moujtahid-portfolio) | Next.js and TypeScript professional portfolio |
+
+### AI & Machine Learning — Selected Previous Projects
+
+| Project | Description |
+|:--|:--|
+| [MiniGPT Studio](https://github.com/admoujta/MiniGPT) | GPT-style language model built and trained from scratch with PyTorch |
+| [CodeMind RAG](https://github.com/admoujta/codemind-engine) | Local codebase assistant with hybrid retrieval and source-grounded answers |
+
+### Systems Programming & Engineering Practice
+
+| Project | Description |
+|:--|:--|
+| [1337 Piscine](https://github.com/admoujta/1337-Pool) | C, Unix, Shell and problem-solving training |
+| [Car Dealership Management](https://github.com/admoujta/car-dealership-management) | Modular C command-line application and file persistence |
+| [Java Practice](https://github.com/admoujta/Java-Practice) | Java OOP, collections, multithreading and practical labs |
+| [C# Practice](https://github.com/admoujta/C_sharp-practice) | Object-oriented programming and .NET workshops |
+| [Arduino Calculator](https://github.com/admoujta/arduino-calculator) | Embedded programming and hardware interaction |
+
+These are selected projects from my engineering journey. Cybersecurity is my current specialization; my previous software and AI work remains part of my technical foundation.
+
+[Explore all repositories](https://github.com/admoujta?tab=repositories)
 
 ### Planned Cybersecurity Labs & Projects
 
