@@ -36,37 +36,126 @@ Technologies encountered through projects, coursework and practical labs. This i
 
 ### 01 / Languages & scripting
 
-<img src="https://img.shields.io/badge/C-123641?style=flat-square&amp;logo=c&amp;logoColor=white" alt="C" height="24" /> <img src="https://img.shields.io/badge/Python-123641?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" height="24" /> <img src="https://img.shields.io/badge/Java-123641?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" height="24" /> <img src="https://img.shields.io/badge/C%23-123641?style=flat-square&amp;logo=csharp&amp;logoColor=white" alt="C#" height="24" /> <img src="https://img.shields.io/badge/PHP-123641?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" height="24" /> <img src="https://img.shields.io/badge/JavaScript-123641?style=flat-square&amp;logo=javascript&amp;logoColor=white" alt="JavaScript" height="24" /> <img src="https://img.shields.io/badge/TypeScript-123641?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" height="24" /> <img src="https://img.shields.io/badge/SQL-123641?style=flat-square" alt="SQL" height="24" /> <img src="https://img.shields.io/badge/Bash-123641?style=flat-square&amp;logo=gnubash&amp;logoColor=white" alt="Bash" height="24" />
+<p>
+  <img src="https://skillicons.dev/icons?i=c&amp;theme=dark" alt="C" title="C" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" alt="C++" title="C++" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=py&amp;theme=dark" alt="Python" title="Python" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=java&amp;theme=dark" alt="Java" title="Java" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=cs&amp;theme=dark" alt="C#" title="C#" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=php&amp;theme=dark" alt="PHP" title="PHP" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript" title="JavaScript" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" alt="TypeScript" title="TypeScript" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=bash&amp;theme=dark" alt="Bash" title="Bash" width="72" height="72" />
+</p>
+
+**C · C++ · Python · Java · C# · PHP · JavaScript · TypeScript · Bash**
+
+**Additional technologies & concepts:** SQL
 
 ### 02 / Frontend & UI
 
-<img src="https://img.shields.io/badge/HTML5-123641?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5" height="24" /> <img src="https://img.shields.io/badge/CSS3-123641?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3" height="24" /> <img src="https://img.shields.io/badge/React-123641?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" height="24" /> <img src="https://img.shields.io/badge/Next.js-123641?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" height="24" /> <img src="https://img.shields.io/badge/Vite-123641?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite" height="24" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-123641?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" height="24" /> <img src="https://img.shields.io/badge/Bootstrap-123641?style=flat-square&amp;logo=bootstrap&amp;logoColor=white" alt="Bootstrap" height="24" /> <img src="https://img.shields.io/badge/Twig-123641?style=flat-square" alt="Twig" height="24" /> <img src="https://img.shields.io/badge/Framer%20Motion-123641?style=flat-square&amp;logo=framer&amp;logoColor=white" alt="Framer Motion" height="24" /> <img src="https://img.shields.io/badge/Recharts-123641?style=flat-square" alt="Recharts" height="24" /> <img src="https://img.shields.io/badge/Axios-123641?style=flat-square&amp;logo=axios&amp;logoColor=white" alt="Axios" height="24" /> <img src="https://img.shields.io/badge/React%20Router-123641?style=flat-square&amp;logo=reactrouter&amp;logoColor=white" alt="React Router" height="24" /> <img src="https://img.shields.io/badge/Lenis-123641?style=flat-square" alt="Lenis" height="24" />
+<p>
+  <img src="https://skillicons.dev/icons?i=html&amp;theme=dark" alt="HTML5" title="HTML5" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=css&amp;theme=dark" alt="CSS3" title="CSS3" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React" title="React" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" alt="Next.js" title="Next.js" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=vite&amp;theme=dark" alt="Vite" title="Vite" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=tailwind&amp;theme=dark" alt="Tailwind CSS" title="Tailwind CSS" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=bootstrap&amp;theme=dark" alt="Bootstrap" title="Bootstrap" width="72" height="72" />
+  <img src="https://api.iconify.design/devicon/framermotion.svg" alt="Framer Motion" title="Framer Motion" width="72" height="72" />
+  <img src="https://api.iconify.design/devicon/axios.svg" alt="Axios" title="Axios" width="72" height="72" />
+  <img src="https://api.iconify.design/devicon/reactrouter.svg" alt="React Router" title="React Router" width="72" height="72" />
+</p>
+
+**HTML5 · CSS3 · React · Next.js · Vite · Tailwind CSS · Bootstrap · Framer Motion · Axios · React Router**
+
+**Additional technologies & concepts:** Twig · Recharts · Lenis
 
 ### 03 / Backend & APIs
 
-<img src="https://img.shields.io/badge/Django-123641?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django" height="24" /> <img src="https://img.shields.io/badge/Django%20REST%20Framework-123641?style=flat-square" alt="Django REST Framework" height="24" /> <img src="https://img.shields.io/badge/FastAPI-123641?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" height="24" /> <img src="https://img.shields.io/badge/Symfony-123641?style=flat-square&amp;logo=symfony&amp;logoColor=white" alt="Symfony" height="24" /> <img src="https://img.shields.io/badge/.NET-123641?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt=".NET" height="24" /> <img src="https://img.shields.io/badge/REST%20API-123641?style=flat-square" alt="REST API" height="24" /> <img src="https://img.shields.io/badge/Doctrine%20ORM-123641?style=flat-square" alt="Doctrine ORM" height="24" /> <img src="https://img.shields.io/badge/Django%20ORM-123641?style=flat-square" alt="Django ORM" height="24" /> <img src="https://img.shields.io/badge/Uvicorn-123641?style=flat-square" alt="Uvicorn" height="24" /> <img src="https://img.shields.io/badge/Node.js-123641?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" height="24" />
+<p>
+  <img src="https://skillicons.dev/icons?i=django&amp;theme=dark" alt="Django" title="Django" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" alt="FastAPI" title="FastAPI" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=symfony&amp;theme=dark" alt="Symfony" title="Symfony" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=dotnet&amp;theme=dark" alt=".NET" title=".NET" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" alt="Node.js" title="Node.js" width="72" height="72" />
+</p>
+
+**Django · FastAPI · Symfony · .NET · Node.js**
+
+**Additional technologies & concepts:** Django REST Framework · REST API · Doctrine ORM · Django ORM · Uvicorn
 
 ### 04 / Databases & caching
 
-<img src="https://img.shields.io/badge/PostgreSQL-123641?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" height="24" /> <img src="https://img.shields.io/badge/MySQL-123641?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" height="24" /> <img src="https://img.shields.io/badge/SQLite-123641?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" height="24" /> <img src="https://img.shields.io/badge/Redis-123641?style=flat-square&amp;logo=redis&amp;logoColor=white" alt="Redis" height="24" /> <img src="https://img.shields.io/badge/MariaDB-123641?style=flat-square&amp;logo=mariadb&amp;logoColor=white" alt="MariaDB" height="24" /> <img src="https://img.shields.io/badge/Oracle%20Database-123641?style=flat-square" alt="Oracle Database" height="24" /> <img src="https://img.shields.io/badge/Neo4j-123641?style=flat-square&amp;logo=neo4j&amp;logoColor=white" alt="Neo4j" height="24" /> <img src="https://img.shields.io/badge/Cassandra-123641?style=flat-square&amp;logo=apachecassandra&amp;logoColor=white" alt="Cassandra" height="24" />
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" alt="PostgreSQL" title="PostgreSQL" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" alt="MySQL" title="MySQL" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" alt="SQLite" title="SQLite" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=redis&amp;theme=dark" alt="Redis" title="Redis" width="72" height="72" />
+  <img src="https://api.iconify.design/devicon/mariadb.svg" alt="MariaDB" title="MariaDB" width="72" height="72" />
+  <img src="https://api.iconify.design/devicon/oracle.svg" alt="Oracle Database" title="Oracle Database" width="72" height="72" />
+  <img src="https://api.iconify.design/devicon/neo4j.svg" alt="Neo4j" title="Neo4j" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=cassandra&amp;theme=dark" alt="Cassandra" title="Cassandra" width="72" height="72" />
+</p>
+
+**PostgreSQL · MySQL · SQLite · Redis · MariaDB · Oracle Database · Neo4j · Cassandra**
 
 ### 05 / AI, ML & retrieval
 
-<img src="https://img.shields.io/badge/PyTorch-123641?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" height="24" /> <img src="https://img.shields.io/badge/Transformers-123641?style=flat-square" alt="Transformers" height="24" /> <img src="https://img.shields.io/badge/BPE%20Tokenization-123641?style=flat-square" alt="BPE Tokenization" height="24" /> <img src="https://img.shields.io/badge/RAG-123641?style=flat-square" alt="RAG" height="24" /> <img src="https://img.shields.io/badge/BM25-123641?style=flat-square" alt="BM25" height="24" /> <img src="https://img.shields.io/badge/TF--IDF-123641?style=flat-square" alt="TF-IDF" height="24" /> <img src="https://img.shields.io/badge/Embeddings-123641?style=flat-square" alt="Embeddings" height="24" /> <img src="https://img.shields.io/badge/Hybrid%20Retrieval-123641?style=flat-square" alt="Hybrid Retrieval" height="24" /> <img src="https://img.shields.io/badge/Ollama-123641?style=flat-square&amp;logo=ollama&amp;logoColor=white" alt="Ollama" height="24" /> <img src="https://img.shields.io/badge/Tree--sitter-123641?style=flat-square" alt="Tree-sitter" height="24" /> <img src="https://img.shields.io/badge/Python%20AST-123641?style=flat-square" alt="Python AST" height="24" /> <img src="https://img.shields.io/badge/Monaco%20Editor-123641?style=flat-square" alt="Monaco Editor" height="24" />
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch&amp;theme=dark" alt="PyTorch" title="PyTorch" width="72" height="72" />
+  <img src="https://api.iconify.design/simple-icons/ollama.svg?color=%2367D9E8" alt="Ollama" title="Ollama" width="72" height="72" />
+  <img src="https://api.iconify.design/simple-icons/treesitter.svg?color=%2367D9E8" alt="Tree-sitter" title="Tree-sitter" width="72" height="72" />
+</p>
+
+**PyTorch · Ollama · Tree-sitter**
+
+**Additional technologies & concepts:** Transformers · BPE Tokenization · RAG · BM25 · TF-IDF · Embeddings · Hybrid Retrieval · Python AST · Monaco Editor
 
 ### 06 / Systems, infrastructure & tools
 
-<img src="https://img.shields.io/badge/Linux-123641?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Linux" height="24" /> <img src="https://img.shields.io/badge/Red%20Hat-123641?style=flat-square&amp;logo=redhat&amp;logoColor=white" alt="Red Hat" height="24" /> <img src="https://img.shields.io/badge/Unix-123641?style=flat-square" alt="Unix" height="24" /> <img src="https://img.shields.io/badge/systemd-123641?style=flat-square" alt="systemd" height="24" /> <img src="https://img.shields.io/badge/Docker-123641?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" height="24" /> <img src="https://img.shields.io/badge/Docker%20Compose-123641?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker Compose" height="24" /> <img src="https://img.shields.io/badge/VMware-123641?style=flat-square&amp;logo=vmware&amp;logoColor=white" alt="VMware" height="24" /> <img src="https://img.shields.io/badge/Git-123641?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" height="24" /> <img src="https://img.shields.io/badge/GitHub-123641?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" height="24" /> <img src="https://img.shields.io/badge/Vercel-123641?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" height="24" /> <img src="https://img.shields.io/badge/Maven-123641?style=flat-square&amp;logo=apachemaven&amp;logoColor=white" alt="Maven" height="24" /> <img src="https://img.shields.io/badge/Arduino-123641?style=flat-square&amp;logo=arduino&amp;logoColor=white" alt="Arduino" height="24" /> <img src="https://img.shields.io/badge/SSH-123641?style=flat-square" alt="SSH" height="24" />
+<p>
+  <img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" alt="Linux" title="Linux" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=redhat&amp;theme=dark" alt="Red Hat" title="Red Hat" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" alt="Docker" title="Docker" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" alt="Docker Compose" title="Docker Compose" width="72" height="72" />
+  <img src="https://api.iconify.design/simple-icons/vmware.svg?color=%2367D9E8" alt="VMware" title="VMware" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" alt="Git" title="Git" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub" title="GitHub" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=vercel&amp;theme=dark" alt="Vercel" title="Vercel" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=maven&amp;theme=dark" alt="Maven" title="Maven" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=arduino&amp;theme=dark" alt="Arduino" title="Arduino" width="72" height="72" />
+</p>
+
+**Linux · Red Hat · Docker · Docker Compose · VMware · Git · GitHub · Vercel · Maven · Arduino**
+
+**Additional technologies & concepts:** Unix · systemd · SSH
 
 ### 07 / Application security foundations
 
-<img src="https://img.shields.io/badge/JWT-123641?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=white" alt="JWT" height="24" /> <img src="https://img.shields.io/badge/RBAC-123641?style=flat-square" alt="RBAC" height="24" /> <img src="https://img.shields.io/badge/Tenant%20Isolation-123641?style=flat-square" alt="Tenant Isolation" height="24" /> <img src="https://img.shields.io/badge/Authentication-123641?style=flat-square" alt="Authentication" height="24" /> <img src="https://img.shields.io/badge/Authorization-123641?style=flat-square" alt="Authorization" height="24" /> <img src="https://img.shields.io/badge/Linux%20Permissions-123641?style=flat-square" alt="Linux Permissions" height="24" /> <img src="https://img.shields.io/badge/TCP%2FIP-123641?style=flat-square" alt="TCP/IP" height="24" /> <img src="https://img.shields.io/badge/DNS-123641?style=flat-square" alt="DNS" height="24" /> <img src="https://img.shields.io/badge/HTTP%2FS-123641?style=flat-square" alt="HTTP/S" height="24" />
+<p>
+  <img src="https://api.iconify.design/simple-icons/jsonwebtokens.svg?color=%2367D9E8" alt="JWT" title="JWT" width="72" height="72" />
+</p>
+
+**JWT**
+
+**Additional technologies & concepts:** RBAC · Tenant Isolation · Authentication · Authorization · Linux Permissions · TCP/IP · DNS · HTTP/S
 
 ## Cybersecurity Toolkit
 
 ### Security toolkit — learning roadmap
 
-<img src="https://img.shields.io/badge/Kali%20Linux-852D40?style=flat-square&amp;logo=kalilinux&amp;logoColor=white" alt="Kali Linux" height="24" /> <img src="https://img.shields.io/badge/Nmap-852D40?style=flat-square" alt="Nmap" height="24" /> <img src="https://img.shields.io/badge/Wireshark-852D40?style=flat-square&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark" height="24" /> <img src="https://img.shields.io/badge/Burp%20Suite-852D40?style=flat-square&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite" height="24" /> <img src="https://img.shields.io/badge/OWASP%20ZAP-852D40?style=flat-square" alt="OWASP ZAP" height="24" /> <img src="https://img.shields.io/badge/OWASP%20Top%2010-852D40?style=flat-square&amp;logo=owasp&amp;logoColor=white" alt="OWASP Top 10" height="24" /> <img src="https://img.shields.io/badge/SIEM-852D40?style=flat-square" alt="SIEM" height="24" /> <img src="https://img.shields.io/badge/Digital%20Forensics-852D40?style=flat-square" alt="Digital Forensics" height="24" />
+<p>
+  <img src="https://skillicons.dev/icons?i=kali&amp;theme=dark" alt="Kali Linux" title="Kali Linux" width="72" height="72" />
+  <img src="https://api.iconify.design/simple-icons/wireshark.svg?color=%2367D9E8" alt="Wireshark" title="Wireshark" width="72" height="72" />
+  <img src="https://api.iconify.design/simple-icons/burpsuite.svg?color=%2367D9E8" alt="Burp Suite" title="Burp Suite" width="72" height="72" />
+  <img src="https://api.iconify.design/simple-icons/owasp.svg?color=%2367D9E8" alt="OWASP ZAP" title="OWASP ZAP" width="72" height="72" />
+  <img src="https://api.iconify.design/simple-icons/owasp.svg?color=%2367D9E8" alt="OWASP Top 10" title="OWASP Top 10" width="72" height="72" />
+</p>
+
+**Kali Linux · Wireshark · Burp Suite · OWASP ZAP · OWASP Top 10**
+
+**Additional technologies & concepts:** Nmap · SIEM · Digital Forensics
 
 These are current learning targets and areas of interest, not certifications or verified mastery. Security testing is restricted to authorized environments.
 
