@@ -63,11 +63,10 @@ Technologies encountered through projects, coursework and practical labs. This i
   <img src="https://skillicons.dev/icons?i=tailwind&amp;theme=dark" alt="Tailwind CSS" title="Tailwind CSS" width="72" height="72" />
   <img src="https://skillicons.dev/icons?i=bootstrap&amp;theme=dark" alt="Bootstrap" title="Bootstrap" width="72" height="72" />
   <img src="https://api.iconify.design/devicon/framermotion.svg" alt="Framer Motion" title="Framer Motion" width="72" height="72" />
-  <img src="https://api.iconify.design/devicon/axios.svg" alt="Axios" title="Axios" width="72" height="72" />
   <img src="https://api.iconify.design/devicon/reactrouter.svg" alt="React Router" title="React Router" width="72" height="72" />
 </p>
 
-**HTML5 · CSS3 · React · Next.js · Vite · Tailwind CSS · Bootstrap · Framer Motion · Axios · React Router**
+**HTML5 · CSS3 · React · Next.js · Vite · Tailwind CSS · Bootstrap · Framer Motion · React Router**
 
 **Additional technologies & concepts:** Twig · Recharts · Lenis
 
