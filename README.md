@@ -1,37 +1,36 @@
 <div align="center">
 
-<img src="./assets/cyber-header.svg" width="100%" alt="Adam Moujtahid — Cybersecurity and Software Engineering, cinematic red and cyan security console" />
+# Adam Moujtahid
 
-<br/>
+### Cybersecurity · Ethical Hacking · Network Security
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-EXPLORE-007C91?style=for-the-badge&logo=vercel&logoColor=white)](https://adam-moujtahid-portfolio.vercel.app/en)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-123641?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-moujtahid-0416b019a/)
-[![GitHub](https://img.shields.io/badge/GITHUB-ADMOUJTA-852D40?style=for-the-badge&logo=github&logoColor=white)](https://github.com/admoujta)
+**4th-Year Engineering Student — EMSI · 1337 / 42**
 
-**Fourth-year Engineering Student · EMSI · 1337 / 42**
+Software Engineering, Systems & Networks | Transitioning toward Cybersecurity
 
-Cybersecurity & Information Security • Software Engineering • AI & HealthTech
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-moujtahid-0416b019a/)
+[![GitHub](https://img.shields.io/badge/GitHub-admoujta-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/admoujta)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-15803D?style=for-the-badge&logo=vercel&logoColor=white)](https://adam-moujtahid-portfolio.vercel.app/en)
 
-[Profile](#01--profile) · [Tech stack](#02--tech-stack) · [Security](#03--security-focus) · [Projects](#04--engineering-projects) · [Roadmap](#05--security-roadmap)
+![Focus](https://img.shields.io/badge/FOCUS-CYBERSECURITY-15803D?style=flat-square)
+![Status](https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-334155?style=flat-square)
 
 </div>
 
 ---
 
-## 01 / Profile
+## About Me
 
-I am Adam Moujtahid, a fourth-year engineering student at EMSI specializing in Cybersecurity (Information Security). My background spans systems programming, full-stack development, databases and artificial intelligence. I am building practical security skills to better understand, protect and engineer reliable digital systems.
+I am a fourth-year engineering student at **EMSI** and part of the **1337 / 42** learning journey. My background includes software engineering, systems programming, databases, networks, artificial intelligence and healthcare technology.
 
-```text
-adam@engineering:~$ whoami
-  Focus       : Cybersecurity & Information Security
-  Foundation  : Software Engineering / Systems / Networks
-  Interests   : Offensive Security / Blue Team / Secure Architecture
-  Explore     : AI & RAG / Healthcare Technology
-  Mode        : Learn -> Build -> Test -> Improve
-```
+I am currently transitioning toward cybersecurity, developing practical skills in offensive security, defensive security and secure software engineering.
 
-## 02 / Tech Stack
+- **Offensive Security:** Ethical hacking, reconnaissance and vulnerability assessment.
+- **Defensive Security:** System hardening, security monitoring and incident response fundamentals.
+- **Application Security:** Authentication, authorization, secure coding and web vulnerabilities.
+- **Network Security:** TCP/IP, network traffic analysis and infrastructure protection.
+
+## Tech Stack
 
 Technologies encountered through projects, coursework and practical labs. This inventory represents experience and exposure, not a claim of expert proficiency.
 
@@ -63,12 +62,7 @@ Technologies encountered through projects, coursework and practical labs. This i
 
 ![JWT](https://img.shields.io/badge/JWT-123641?style=flat-square&logo=jsonwebtokens&logoColor=white) ![RBAC](https://img.shields.io/badge/RBAC-123641?style=flat-square) ![Tenant Isolation](https://img.shields.io/badge/Tenant%20Isolation-123641?style=flat-square) ![Authentication](https://img.shields.io/badge/Authentication-123641?style=flat-square) ![Authorization](https://img.shields.io/badge/Authorization-123641?style=flat-square) ![Linux Permissions](https://img.shields.io/badge/Linux%20Permissions-123641?style=flat-square) ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-123641?style=flat-square) ![DNS](https://img.shields.io/badge/DNS-123641?style=flat-square) ![HTTP/S](https://img.shields.io/badge/HTTP%2FS-123641?style=flat-square)
 
-## 03 / Security Focus
-
-<table>
-<tr><th align="left">OFFENSIVE / RED TEAM</th><th align="left">DEFENSIVE / BLUE TEAM</th></tr>
-<tr><td valign="top">Authorized ethical hacking<br/>Reconnaissance &amp; enumeration<br/>Web and API vulnerability assessment<br/>OWASP security testing<br/>Responsible reporting</td><td valign="top">Linux hardening &amp; access control<br/>Network monitoring &amp; packet analysis<br/>Log analysis &amp; threat detection<br/>SOC / SIEM fundamentals<br/>Incident response fundamentals</td></tr>
-</table>
+## Cybersecurity Toolkit
 
 ### Security toolkit — learning roadmap
 
@@ -76,73 +70,103 @@ Technologies encountered through projects, coursework and practical labs. This i
 
 These are current learning targets and areas of interest, not certifications or verified mastery. Security testing is restricted to authorized environments.
 
-## 04 / Engineering Projects
+## Security Domains
 
-### Healthcare & secure application architecture
+| Domain | Areas of focus |
+|:--|:--|
+| **Penetration Testing** | Reconnaissance, enumeration, vulnerability assessment and reporting |
+| **Web & API Security** | OWASP Top 10, access control, injection and session security |
+| **Network Security** | Packet analysis, segmentation, firewalls and secure protocols |
+| **System Security** | Linux permissions, privilege management, hardening and auditing |
+| **Blue Team & SOC** | Log analysis, threat detection, SIEM and incident response fundamentals |
+| **Security Automation** | Python and Bash scripting, repeatable authorized security checks |
 
-| Repository | Engineering focus | Stack |
+## All Projects
+
+All 18 project and learning repositories currently listed in my GitHub account, organized by domain. Private repositories are labeled accordingly; their code is not publicly accessible.
+
+### Healthcare Technology
+
+| Project | Description | Tech Stack |
 |:--|:--|:--|
-| [Medical Management System](https://github.com/admoujta/Medical-Management-System) | Multi-tenant healthcare SaaS, JWT and role-based access | React · FastAPI · PostgreSQL · Redis |
-| [Attendance & Grades Portal](https://github.com/admoujta/Portail-Absence) | Academic workflows and differentiated user roles | Django · DRF · React · PostgreSQL |
-| [RestauManager](https://github.com/admoujta/restaurant-management-system) | Protected routes, reservations and role-based dashboards | PHP · Symfony · Twig · PostgreSQL |
+| [Medical Management System](https://github.com/admoujta/Medical-Management-System) | Multi-tenant healthcare SaaS with authentication and role-based access | React, TypeScript, FastAPI, PostgreSQL, Redis, Docker |
+| [Pharmacy Management System](https://github.com/admoujta/pharmacy-management-system) | Project repository initialized; implementation not yet published | Not yet documented |
 
-### Artificial intelligence & data
+### Artificial Intelligence & Machine Learning
 
-| Repository | Engineering focus | Stack |
+| Project | Description | Tech Stack |
 |:--|:--|:--|
-| [MiniGPT Studio](https://github.com/admoujta/MiniGPT) | Educational GPT-style model trained from scratch, BPE and causal attention | Python · PyTorch · FastAPI · React |
-| [CodeMind RAG](https://github.com/admoujta/codemind-engine) | Local code assistant, source citations, BM25, TF-IDF and hybrid retrieval | Python · FastAPI · React · SQLite · Ollama |
+| [MiniGPT Studio](https://github.com/admoujta/MiniGPT) | Educational GPT-style language model built and trained from scratch | Python, PyTorch, BPE, FastAPI, React, TypeScript |
+| [CodeMind RAG](https://github.com/admoujta/codemind-engine) | Local codebase assistant with hybrid retrieval and source-grounded answers | Python, BM25, TF-IDF, Ollama, FastAPI, React, SQLite |
 
-### Systems programming & foundations
+### Software Engineering & Web Applications
 
-| Repository | Engineering focus |
+| Project | Description | Tech Stack |
+|:--|:--|:--|
+| [Restaurant Management System](https://github.com/admoujta/restaurant-management-system) | Restaurant operations, protected routes and role-based dashboards | PHP, Symfony, Twig, PostgreSQL, Bootstrap, Docker |
+| [Attendance & Grades Portal](https://github.com/admoujta/Portail-Absence) | Academic management with differentiated user roles | Django, DRF, React, PostgreSQL, JWT |
+| [Event Management](https://github.com/admoujta/Management-Event) | Event management and REST API | Python, Django, DRF, SQLite, MySQL |
+| [E-Commerce Gaming Store](https://github.com/admoujta/E-commerce) | Responsive online storefront and persistent cart | HTML, CSS, JavaScript |
+| [To-Do Application](https://github.com/admoujta/To_Do_list) | Full-stack task management portal | Django, DRF, React, SQLite, PostgreSQL |
+| [Personal Portfolio](https://github.com/admoujta/adam-moujtahid-portfolio) | Professional portfolio and project showcase | Next.js, TypeScript, React, Tailwind CSS, Framer Motion |
+
+### Systems Programming & 1337 / 42
+
+| Project | Description | Tech Stack |
+|:--|:--|:--|
+| [Libft](https://github.com/admoujta/Libft) | C standard library reimplementation and memory management | C, Make, Unix |
+| [Get Next Line](https://github.com/admoujta/Get-Next-Line) | Line-by-line file reading, file descriptors and buffer handling | C, Unix |
+| [1337 Piscine](https://github.com/admoujta/1337-Pool) | Systems programming and problem-solving training | C, Shell, Unix |
+| [GRADEME](https://github.com/admoujta/GRADEME) (Private) | Validated programming exercises | C |
+| [Car Dealership Management](https://github.com/admoujta/car-dealership-management) | Modular command-line management application | C, file persistence |
+
+### Object-Oriented Programming & Embedded Systems
+
+| Project | Description | Tech Stack |
+|:--|:--|:--|
+| [Java Practice](https://github.com/admoujta/Java-Practice) (Private) | OOP, collections, functional programming, streams and multithreading | Java |
+| [C# Practice](https://github.com/admoujta/C_sharp-practice) (Private) | Object-oriented programming and .NET workshops | C#, .NET |
+| [Arduino Calculator](https://github.com/admoujta/arduino-calculator) | Embedded programming and hardware interaction | Arduino |
+
+Security-related features listed above are engineering foundations, not claims of completed security audits.
+
+[Explore all public repositories](https://github.com/admoujta?tab=repositories) · [Profile README](https://github.com/admoujta/admoujta)
+
+### Planned Cybersecurity Labs & Projects
+
+- **Network Security Lab** — isolated virtual network, packet analysis and firewall configuration.
+- **Python Security Toolkit** — authorized network inventory and automated log analysis.
+- **Web Security Lab** — OWASP vulnerability exercises and remediation write-ups.
+- **Linux Hardening Lab** — permissions, SSH configuration, service auditing and hardening.
+- **SOC Home Lab** — centralized logging, detection rules and incident investigation.
+
+## Learning Roadmap
+
+| Phase | Focus |
 |:--|:--|
-| [Libft](https://github.com/admoujta/Libft) | C library implementation and memory management |
-| [Get Next Line](https://github.com/admoujta/Get-Next-Line) | File descriptors, buffers and memory safety practice |
-| [1337 Piscine](https://github.com/admoujta/1337-Pool) · [GRADEME](https://github.com/admoujta/GRADEME) | C, Shell, Unix and problem solving |
-| [Car Dealership Management](https://github.com/admoujta/car-dealership-management) | Modular C application and file persistence |
-| [Java Practice](https://github.com/admoujta/Java-Practice) · [C# Practice](https://github.com/admoujta/C_sharp-practice) | OOP, collections, threads and .NET workshops |
-| [Arduino Calculator](https://github.com/admoujta/arduino-calculator) | Embedded programming and hardware interaction |
+| 01 | Linux, networking and security fundamentals |
+| 02 | Ethical hacking methodology and authorized lab practice |
+| 03 | Web application and API security |
+| 04 | Blue Team, SOC operations and incident response |
+| 05 | Practical projects, CTF write-ups and security reporting |
 
-<details>
-<summary><b>More software engineering projects</b></summary>
-
-| Repository | Stack |
-|:--|:--|
-| [Event Management](https://github.com/admoujta/Management-Event) | Python · Django · DRF · SQLite · MySQL |
-| [E-Commerce Gaming Store](https://github.com/admoujta/E-commerce) | HTML · CSS · JavaScript |
-| [To-Do Application](https://github.com/admoujta/To_Do_list) | Django · React · REST API |
-| [Personal Portfolio](https://github.com/admoujta/adam-moujtahid-portfolio) | Next.js · React · TypeScript · Tailwind CSS |
-
-</details>
-
-Security-related features above are documented engineering foundations, not a claim that these applications have passed security audits.
-
-## 05 / Security Roadmap
-
-| Track | Planned practice |
-|:--|:--|
-| 01 — Foundations | Linux, networking, permissions, SSH and virtualization |
-| 02 — Network lab | Isolated virtual network, packet analysis and firewall configuration |
-| 03 — AppSec lab | OWASP exercises, authentication and access control reviews |
-| 04 — Security automation | Python and Bash scripts for authorized inventory and log analysis |
-| 05 — Blue Team lab | Centralized logs, detection rules and incident investigation |
-
-Learning resources: [TryHackMe](https://tryhackme.com/) · [Hack The Box](https://www.hackthebox.com/) · [PortSwigger Academy](https://portswigger.net/web-security) · [OWASP](https://owasp.org/)
+**Learning platforms of interest:** [TryHackMe](https://tryhackme.com/) · [Hack The Box](https://www.hackthebox.com/) · [PortSwigger Web Security Academy](https://portswigger.net/web-security) · [OWASP](https://owasp.org/)
 
 ---
 
 <div align="center">
 
-## 06 / GitHub Activity
+## GitHub Activity
 
-[![Followers](https://img.shields.io/github/followers/admoujta?style=for-the-badge&logo=github&color=007C91&labelColor=09161D)](https://github.com/admoujta?tab=followers)
-[![Repositories](https://img.shields.io/badge/REPOSITORIES-EXPLORE-852D40?style=for-the-badge&logo=github&labelColor=09161D)](https://github.com/admoujta?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/admoujta?style=flat-square&logo=github&color=15803D)](https://github.com/admoujta?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=admoujta&style=flat-square&color=15803d)
 
-[View contribution history](https://github.com/admoujta?tab=overview)
+[Explore repositories](https://github.com/admoujta?tab=repositories) · [Contribution history](https://github.com/admoujta?tab=overview)
+
+## Security Ethics
+
+All security testing must be conducted in controlled environments or with explicit authorization. I value responsible disclosure, privacy and professional integrity.
 
 **Understand the attack. Strengthen the defense.**
-
-<sub>Responsible disclosure · Authorized testing · Privacy · Continuous learning</sub>
 
 </div>
