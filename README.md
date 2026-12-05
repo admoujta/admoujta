@@ -117,8 +117,7 @@ Technologies encountered through projects, coursework and practical labs. This i
 <p>
   <img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" alt="Linux" title="Linux" width="72" height="72" />
   <img src="https://skillicons.dev/icons?i=redhat&amp;theme=dark" alt="Red Hat" title="Red Hat" width="72" height="72" />
-  <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" alt="Docker" title="Docker" width="72" height="72" />
-  <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" alt="Docker Compose" title="Docker Compose" width="72" height="72" />
+  <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" alt="Docker and Docker Compose" title="Docker and Docker Compose" width="72" height="72" />
   <img src="https://api.iconify.design/simple-icons/vmware.svg?color=%2367D9E8" alt="VMware" title="VMware" width="72" height="72" />
   <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" alt="Git" title="Git" width="72" height="72" />
   <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub" title="GitHub" width="72" height="72" />
@@ -127,7 +126,7 @@ Technologies encountered through projects, coursework and practical labs. This i
   <img src="https://skillicons.dev/icons?i=arduino&amp;theme=dark" alt="Arduino" title="Arduino" width="72" height="72" />
 </p>
 
-**Linux · Red Hat · Docker · Docker Compose · VMware · Git · GitHub · Vercel · Maven · Arduino**
+**Linux · Red Hat · Docker / Docker Compose · VMware · Git · GitHub · Vercel · Maven · Arduino**
 
 **Additional technologies & concepts:** Unix · systemd · SSH
 
@@ -149,11 +148,10 @@ Technologies encountered through projects, coursework and practical labs. This i
   <img src="https://skillicons.dev/icons?i=kali&amp;theme=dark" alt="Kali Linux" title="Kali Linux" width="72" height="72" />
   <img src="https://api.iconify.design/simple-icons/wireshark.svg?color=%2367D9E8" alt="Wireshark" title="Wireshark" width="72" height="72" />
   <img src="https://api.iconify.design/simple-icons/burpsuite.svg?color=%2367D9E8" alt="Burp Suite" title="Burp Suite" width="72" height="72" />
-  <img src="https://api.iconify.design/simple-icons/owasp.svg?color=%2367D9E8" alt="OWASP ZAP" title="OWASP ZAP" width="72" height="72" />
-  <img src="https://api.iconify.design/simple-icons/owasp.svg?color=%2367D9E8" alt="OWASP Top 10" title="OWASP Top 10" width="72" height="72" />
+  <img src="https://api.iconify.design/simple-icons/owasp.svg?color=%2367D9E8" alt="OWASP" title="OWASP (ZAP and Top 10)" width="72" height="72" />
 </p>
 
-**Kali Linux · Wireshark · Burp Suite · OWASP ZAP · OWASP Top 10**
+**Kali Linux · Wireshark · Burp Suite · OWASP (ZAP & Top 10)**
 
 **Additional technologies & concepts:** Nmap · SIEM · Digital Forensics
 
