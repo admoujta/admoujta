@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-labelledby="title desc">
+<title id="title">Adam Moujtahid — Cybersecurity and Engineering</title><desc id="desc">Dark teal cinematic security console with red and cyan ambient light, network paths, shield and a subtle animated scan.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#09161D"/><stop offset=".54" stop-color="#052029"/><stop offset="1" stop-color="#002A33"/></linearGradient>
+<radialGradient id="red"><stop stop-color="#D91E36" stop-opacity=".36"/><stop offset="1" stop-color="#D91E36" stop-opacity="0"/></radialGradient>
+<radialGradient id="cyan"><stop stop-color="#00BCD4" stop-opacity=".24"/><stop offset="1" stop-color="#00BCD4" stop-opacity="0"/></radialGradient>
+<linearGradient id="line"><stop stop-color="#D91E36"/><stop offset=".45" stop-color="#254652"/><stop offset="1" stop-color="#00BCD4"/></linearGradient>
+<linearGradient id="scan" x2="0" y2="1"><stop stop-color="#5EE7F2" stop-opacity="0"/><stop offset=".96" stop-color="#5EE7F2" stop-opacity=".08"/><stop offset="1" stop-color="#5EE7F2" stop-opacity=".38"/></linearGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#64CBD8" stroke-opacity=".08"/></pattern>
+<clipPath id="clip"><rect x="1" y="1" width="998" height="308" rx="16"/></clipPath>
+</defs>
+<style>
+.scan { animation: sweep 9s linear infinite; }
+.orbit { transform-origin: 816px 153px; animation: spin 35s linear infinite; }
+.node { animation: pulse 4s ease-in-out infinite; }
+@keyframes sweep { from { transform: translateY(-100px); } to { transform: translateY(345px); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes pulse { 0%,100% { opacity:.45; } 50% { opacity:1; } }
+@media (prefers-reduced-motion: reduce) { .scan,.orbit,.node { animation:none; } }
+</style>
+<g clip-path="url(#clip)">
+<rect width="1000" height="310" fill="url(#bg)"/>
+<ellipse cx="32" cy="155" rx="300" ry="260" fill="url(#red)"/>
+<ellipse cx="920" cy="140" rx="340" ry="275" fill="url(#cyan)"/>
+<rect width="1000" height="310" fill="url(#grid)"/>
+<g fill="none" stroke-width="1.2" opacity=".55">
+<path d="M0 77H44L70 51H141M0 235H51L78 208H118" stroke="#D91E36"/>
+<path d="M1000 76H948L921 49H876M1000 231H951L925 257H879M675 53H706L735 82H765M663 248H711L744 215" stroke="#2DA9BD"/>
+<path d="M650 105H699L724 130H747M666 198H707L733 174" stroke="#307682" stroke-dasharray="4 7"/>
+</g>
+<g fill="#56DDEB" class="node"><circle cx="141" cy="51" r="2.5" fill="#F05A69"/><circle cx="118" cy="208" r="2.5" fill="#F05A69"/><circle cx="876" cy="49" r="3"/><circle cx="879" cy="257" r="3"/><circle cx="675" cy="53" r="2.5"/><circle cx="663" cy="248" r="2.5"/></g>
+<g font-family="monospace" font-size="12" letter-spacing="2" fill="#A8CED4"><text x="40" y="35">AM / ENGINEERING PROFILE</text><text x="960" y="35" text-anchor="end">SECURITY · 01</text></g>
+<path d="M40 49H960" stroke="url(#line)" stroke-opacity=".65"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="68" y="112" font-size="15" letter-spacing="4" fill="#6BE1ED">BUILD / SECURE / LEARN</text>
+<text x="64" y="169" font-size="53" font-weight="700" fill="#F1F5F9">ADAM MOUJTAHID</text>
+<text x="67" y="205" font-size="22" font-weight="500" fill="#BBD6DF">Cybersecurity &amp; Software Engineering</text>
+<text x="68" y="235" font-size="15" fill="#9BB9C3">EMSI · Systems · Networks · AI · HealthTech</text>
+</g>
+<g fill="none" stroke="#41C8D9">
+<circle cx="816" cy="153" r="91" stroke-opacity=".27"/>
+<circle cx="816" cy="153" r="75" stroke-opacity=".55" stroke-dasharray="2 7" stroke-width="2"/>
+<circle cx="816" cy="153" r="57" stroke-opacity=".24"/>
+<g class="orbit" stroke-width="2.5"><path d="M816 62 A91 91 0 0 1 907 153" stroke="#64E2EE"/><path d="M816 244 A91 91 0 0 1 725 153" stroke="#E84759"/><circle cx="907" cy="153" r="3" fill="#64E2EE"/><circle cx="725" cy="153" r="3" fill="#E84759" stroke="#E84759"/></g>
+<path d="M816 103L851 117V150C851 173 836 187 816 199C796 187 781 173 781 150V117Z" fill="#061D27" stroke="#78E5EF" stroke-width="2"/>
+<rect x="802" y="143" width="28" height="23" rx="4" stroke-width="2" stroke="#78E5EF"/><path d="M808 143V136a8 8 0 0 1 16 0v7M816 151v8" stroke-width="2" stroke="#78E5EF"/>
+</g>
+<path d="M40 263H960" stroke="url(#line)" stroke-opacity=".65"/>
+<g font-family="monospace" font-size="11" letter-spacing="1.5"><text x="40" y="286" fill="#9BB9C3">01 / OFFENSIVE</text><text x="258" y="286" fill="#9BB9C3">02 / DEFENSIVE</text><text x="478" y="286" fill="#9BB9C3">03 / ENGINEERING</text><circle cx="800" cy="282" r="3.5" fill="#67E0E9" class="node"/><text x="960" y="286" fill="#67E0E9" text-anchor="end">LEARNING &amp; BUILDING</text></g>
+<rect class="scan" x="0" y="-25" width="1000" height="25" fill="url(#scan)"/>
+</g><rect x="1" y="1" width="998" height="308" rx="16" fill="none" stroke="url(#line)" stroke-opacity=".8"/>
+</svg>
