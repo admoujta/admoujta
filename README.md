@@ -176,7 +176,7 @@ All 15 public project and learning repositories, organized by domain.
 | Project | Description | Tech Stack |
 |:--|:--|:--|
 | [Medical Management System](https://github.com/admoujta/Medical-Management-System) | Multi-tenant healthcare SaaS with authentication and role-based access | React, TypeScript, FastAPI, PostgreSQL, Redis, Docker |
-| [Pharmacy Management System](https://github.com/admoujta/pharmacy-management-system) | Project repository initialized; implementation not yet published | Not yet documented |
+| [Pharmacie Nova — Pharmacy Management System](https://github.com/admoujta/pharmacy-management-system) | Full-stack pharmacy platform with FEFO inventory, barcode POS, PDF billing, financial reports, RBAC, audit logging and automated tests | C#, .NET 10, ASP.NET Core MVC, EF Core, SQL Server, Razor, Bootstrap, Chart.js, xUnit |
 
 ### Artificial Intelligence & Machine Learning
 
