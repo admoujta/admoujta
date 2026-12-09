@@ -104,7 +104,7 @@ Technologies encountered through projects, coursework and practical labs. This i
 <p>
   <img src="https://skillicons.dev/icons?i=pytorch&amp;theme=dark" alt="PyTorch" title="PyTorch" width="72" height="72" />
   <img src="https://api.iconify.design/simple-icons/ollama.svg?color=%2367D9E8" alt="Ollama" title="Ollama" width="72" height="72" />
-  <img src="https://api.iconify.design/simple-icons/treesitter.svg?color=%2367D9E8" alt="Tree-sitter" title="Tree-sitter" width="72" height="72" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Tree-sitter-small.png" alt="Tree-sitter" title="Tree-sitter" width="72" height="72" />
 </p>
 
 **PyTorch · Ollama · Tree-sitter**
