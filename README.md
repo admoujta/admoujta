@@ -2,18 +2,18 @@
 
 # Adam Moujtahid
 
-### Cybersecurity · Ethical Hacking · Network Security
+### Cybersecurity Engineer in Training
 
 **4th-Year Engineering Student — EMSI · 1337 / 42**
 
-Software Engineering, Systems & Networks | Transitioning toward Cybersecurity
+Ethical Hacking · Network Security · Application Security · Cyber Defense
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-moujtahid-0416b019a/)
 [![GitHub](https://img.shields.io/badge/GitHub-admoujta-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/admoujta)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-15803D?style=for-the-badge&logo=vercel&logoColor=white)](https://adam-moujtahid-portfolio.vercel.app/en)
 
 ![Focus](https://img.shields.io/badge/FOCUS-CYBERSECURITY-15803D?style=flat-square)
-![Status](https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-334155?style=flat-square)
+![Status](https://img.shields.io/badge/STATUS-ENGINEER%20IN%20TRAINING-334155?style=flat-square)
 
 </div>
 
@@ -21,9 +21,9 @@ Software Engineering, Systems & Networks | Transitioning toward Cybersecurity
 
 ## About Me
 
-I am a fourth-year engineering student at **EMSI** and part of the **1337 / 42** learning journey. My background includes software engineering, systems programming, databases, networks, artificial intelligence and healthcare technology.
+I am a **Cybersecurity Engineer in Training**, currently in my fourth year of engineering studies at **EMSI** and part of the **1337 / 42** learning journey. My technical background combines software engineering, systems programming, networking, databases and artificial intelligence.
 
-I am currently transitioning toward cybersecurity, developing practical skills in offensive security, defensive security and secure software engineering.
+My primary focus is cybersecurity engineering: protecting systems, networks and applications through practical offensive security, defensive security and secure software development.
 
 - **Offensive Security:** Ethical hacking, reconnaissance and vulnerability assessment.
 - **Defensive Security:** System hardening, security monitoring and incident response fundamentals.
