@@ -169,7 +169,7 @@ These are current learning targets and areas of interest, not certifications or 
 
 ## All Projects
 
-All 15 public project and learning repositories, organized by domain.
+All 16 public project and learning repositories, organized by domain.
 
 ### Healthcare Technology
 
@@ -184,6 +184,12 @@ All 15 public project and learning repositories, organized by domain.
 |:--|:--|:--|
 | [MiniGPT Studio](https://github.com/admoujta/MiniGPT) | Educational GPT-style language model built and trained from scratch | Python, PyTorch, BPE, FastAPI, React, TypeScript |
 | [CodeMind RAG](https://github.com/admoujta/codemind-engine) | Local codebase assistant with hybrid retrieval and source-grounded answers | Python, BM25, TF-IDF, Ollama, FastAPI, React, SQLite |
+
+### Big Data & NoSQL Engineering
+
+| Project | Description | Tech Stack |
+|:--|:--|:--|
+| [SmartCommerce — Graph-Based E-Commerce Recommender](https://github.com/admoujta/smartcommerce-graph-recommender) | Full-stack e-commerce platform with personalized graph-based recommendations, Jaccard, cosine and hybrid ranking, interactive analytics and database benchmarks | Python, MongoDB, Neo4j, FastAPI, React, TypeScript, Docker |
 
 ### Software Engineering & Web Applications
 
