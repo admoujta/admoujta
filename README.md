@@ -1,21 +1,12 @@
-<div align="center">
-
 # Adam Moujtahid
 
-### Cybersecurity Engineer in Training
+**Cybersecurity engineering student | Secure software & systems**
 
-**4th-Year Engineering Student — EMSI · 1337 / 42**
+I build applications, study how systems behave, and explore how to make them more resilient. My work connects software engineering, networking, Linux and practical security.
 
-Ethical Hacking · Network Security · Application Security · Cyber Defense
+EMSI — Fourth-year engineering student · 1337 / 42
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-moujtahid-0416b019a/)
-[![GitHub](https://img.shields.io/badge/GitHub-admoujta-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/admoujta)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-15803D?style=for-the-badge&logo=vercel&logoColor=white)](https://adam-moujtahid-portfolio.vercel.app/en)
-
-![Focus](https://img.shields.io/badge/FOCUS-CYBERSECURITY-15803D?style=flat-square)
-![Status](https://img.shields.io/badge/STATUS-ENGINEER%20IN%20TRAINING-334155?style=flat-square)
-
-</div>
+[Portfolio](https://adam-moujtahid-portfolio.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/adam-moujtahid-0416b019a/) · [Repositories](https://github.com/admoujta?tab=repositories)
 
 ---
 
@@ -67,6 +58,8 @@ Technologies encountered through projects, coursework and practical labs. This i
 </p>
 
 **HTML5 · CSS3 · React · Next.js · Vite · Tailwind CSS · Bootstrap · Framer Motion · React Router**
+
+**Mobile development:** React Native · Expo · Expo Router · EAS Build · native Android and iOS builds
 
 **Additional technologies & concepts:** Twig · Recharts · Lenis
 
@@ -127,7 +120,7 @@ Technologies encountered through projects, coursework and practical labs. This i
 
 **Linux · Red Hat · Docker / Docker Compose · VMware · Git · GitHub · Vercel · Maven · Arduino**
 
-**Additional technologies & concepts:** Unix · systemd · SSH
+**Additional technologies & concepts:** Unix · systemd · SSH · GitHub Actions · GitHub Pages · Neon
 
 ### 07 / Application security foundations
 
@@ -169,7 +162,7 @@ These are current learning targets and areas of interest, not certifications or 
 
 ## All Projects
 
-All 16 public project and learning repositories, organized by domain.
+Public projects and learning repositories, organized by domain.
 
 ### Healthcare Technology
 
@@ -195,6 +188,7 @@ All 16 public project and learning repositories, organized by domain.
 
 | Project | Description | Tech Stack |
 |:--|:--|:--|
+| **[FitLife — Fitness & Nutrition](https://github.com/admoujta/fitlife-fitness-nutrition)** | **Team lead** of a five-person project. Led architecture, backend integration, release engineering and deployment of a cross-platform fitness and nutrition tracker. Includes JWT authentication, per-user data access, workout and nutrition journals, goals, barcode scanning and local reminders. [Live Web app](https://admoujta.github.io/fitlife-fitness-nutrition/) · [Android APK & iOS test build](https://github.com/admoujta/fitlife-fitness-nutrition/releases/tag/v3.0.0) | React Native, Expo, JavaScript, Django REST Framework, PostgreSQL, Neon, Vercel, GitHub Pages |
 | [Restaurant Management System](https://github.com/admoujta/restaurant-management-system) | Restaurant operations, protected routes and role-based dashboards | PHP, Symfony, Twig, PostgreSQL, Bootstrap, Docker |
 | [Attendance & Grades Portal](https://github.com/admoujta/Portail-Absence) | Academic management with differentiated user roles | Django, DRF, React, PostgreSQL, JWT |
 | [Event Management](https://github.com/admoujta/Management-Event) | Event management and REST API | Python, Django, DRF, SQLite, MySQL |
@@ -217,7 +211,7 @@ All 16 public project and learning repositories, organized by domain.
 |:--|:--|:--|
 | [Arduino Calculator](https://github.com/admoujta/arduino-calculator) | Embedded programming and hardware interaction | Arduino |
 
-Security-related features listed above are engineering foundations, not claims of completed security audits.
+Security-related features listed above are engineering foundations, not claims of completed security audits. FitLife's iOS download requires valid personal signing before installation.
 
 [Explore all public repositories](https://github.com/admoujta?tab=repositories) · [Profile README](https://github.com/admoujta/admoujta)
 
