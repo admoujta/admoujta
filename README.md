@@ -1,12 +1,21 @@
+<div align="center">
+
 # Adam Moujtahid
 
-**Cybersecurity engineering student | Secure software & systems**
+### Cybersecurity Engineer in Training
 
-I build applications, study how systems behave, and explore how to make them more resilient. My work connects software engineering, networking, Linux and practical security.
+**4th-Year Engineering Student — EMSI · 1337 / 42**
 
-EMSI — Fourth-year engineering student · 1337 / 42
+Ethical Hacking · Network Security · Application Security · Cyber Defense
 
-[Portfolio](https://adam-moujtahid-portfolio.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/adam-moujtahid-0416b019a/) · [Repositories](https://github.com/admoujta?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-moujtahid-0416b019a/)
+[![GitHub](https://img.shields.io/badge/GitHub-admoujta-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/admoujta)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-15803D?style=for-the-badge&logo=vercel&logoColor=white)](https://adam-moujtahid-portfolio.vercel.app/en)
+
+![Focus](https://img.shields.io/badge/FOCUS-CYBERSECURITY-15803D?style=flat-square)
+![Status](https://img.shields.io/badge/STATUS-ENGINEER%20IN%20TRAINING-334155?style=flat-square)
+
+</div>
 
 ---
 
