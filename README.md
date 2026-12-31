@@ -173,6 +173,12 @@ These are current learning targets and areas of interest, not certifications or 
 
 Public projects and learning repositories, organized by domain.
 
+### Cybersecurity & Digital Forensics
+
+| Project | Description | Tech Stack |
+|:--|:--|:--|
+| **[LogSentinel — Offline Security Log Forensics & Threat Detection](https://github.com/admoujta/logsentinel)** | Offline-first defensive security platform with secure log ingestion, six detection rules, incident correlation, explainable risk scoring, experimental ML, SHA-256 evidence integrity, eleven investigation dashboard views and three PDF report types. **601 automated tests passed.** [Official v1.0.0 release](https://github.com/admoujta/logsentinel/releases/tag/v1.0.0) | Python, Pydantic, Typer, SQLite, Scikit-learn, Streamlit, Plotly, ReportLab, Pytest, GitHub Actions |
+
 ### Healthcare Technology
 
 | Project | Description | Tech Stack |
