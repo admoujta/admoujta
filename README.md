@@ -178,6 +178,7 @@ Public projects and learning repositories, organized by domain.
 | Project | Description | Tech Stack |
 |:--|:--|:--|
 | **[LogSentinel — Offline Security Log Forensics & Threat Detection](https://github.com/admoujta/logsentinel)** | Offline-first defensive security platform with secure log ingestion, six detection rules, incident correlation, explainable risk scoring, experimental ML, SHA-256 evidence integrity, eleven investigation dashboard views and three PDF report types. **601 automated tests passed.** [Official v1.0.0 release](https://github.com/admoujta/logsentinel/releases/tag/v1.0.0) | Python, Pydantic, Typer, SQLite, Scikit-learn, Streamlit, Plotly, ReportLab, Pytest, GitHub Actions |
+| [NETRA — Network Threat Intelligence](https://github.com/admoujta/NETRA) | **In progress — planning stage.** Offline-first network security platform for authorized packet capture analysis, intrusion detection, incident correlation and digital forensics. | Planned: Python, Scapy, Suricata (optional), FastAPI, React, TypeScript, PostgreSQL, Docker |
 
 ### Healthcare Technology
 
@@ -197,7 +198,7 @@ Public projects and learning repositories, organized by domain.
 
 | Project | Description | Tech Stack |
 |:--|:--|:--|
-| [SmartCommerce — Graph-Based E-Commerce Recommender](https://github.com/admoujta/smartcommerce-graph-recommender) | Full-stack e-commerce platform with personalized graph-based recommendations, Jaccard, cosine and hybrid ranking, interactive analytics and database benchmarks | Python, MongoDB, Neo4j, FastAPI, React, TypeScript, Docker |
+| [NEXORA — Graph-Based E-Commerce Recommender](https://github.com/admoujta/nexora-graph-recommender) | Full-stack e-commerce platform with personalized graph-based recommendations, Jaccard, cosine and hybrid ranking, interactive analytics and database benchmarks | Python, MongoDB, Neo4j, FastAPI, React, TypeScript, Docker |
 
 ### Software Engineering & Web Applications
 
@@ -210,6 +211,12 @@ Public projects and learning repositories, organized by domain.
 | [E-Commerce Gaming Store](https://github.com/admoujta/E-commerce) | Responsive online storefront and persistent cart | HTML, CSS, JavaScript |
 | [To-Do Application](https://github.com/admoujta/To_Do_list) | Full-stack task management portal | Django, DRF, React, SQLite, PostgreSQL |
 | [Personal Portfolio](https://github.com/admoujta/adam-moujtahid-portfolio) | Professional portfolio and project showcase | Next.js, TypeScript, React, Tailwind CSS, Framer Motion |
+
+### Java & Desktop Applications
+
+| Project | Description | Tech Stack |
+|:--|:--|:--|
+| [REGISTRE — Inventory & Supply Management](https://github.com/admoujta/registre-inventory-management) | Native desktop inventory management application with product and supplier management, transactional stock movements, role-based access, dashboards and stock alerts. | Java 23, JavaFX, FXML, CSS, JDBC, MySQL, Maven, JUnit 5 |
 
 ### Systems Programming & 1337 / 42
 
